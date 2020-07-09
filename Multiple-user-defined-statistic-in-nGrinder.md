@@ -8,7 +8,7 @@ you can see the chart for user defined statistics in the detailed report.
 
 <img width="700" src="assets/multiple-user-defined-statistic-2.png">
 
-2. 
+2. Multi tests.
 
 <img width="700" src="assets/multiple-user-defined-statistic-3.png">
 
