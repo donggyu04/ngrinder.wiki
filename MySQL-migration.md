@@ -11,3 +11,5 @@ you can use by following steps.
 5. 
 
    <img width="561" src="assets/mysql-migration-2.png">
+
+> You must create the ngrinder database manually in your MySQL before running the script.
