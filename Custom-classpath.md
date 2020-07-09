@@ -2,5 +2,10 @@ Some tests may need to large amounts of libraries. it leads to time consuming fo
 If you want to avoid this, you can distribute libraries to agent machine manually before running the test.  
 until now, you must put them in `lib` folder that unzipped downloaded agent archive. it was a very limited option so we decided to provide a way to add classpath on worker process.
 
-let's see how to add common-lang3-3-10.jar library to classpath 
+let's see how to add `common-lang3-3-10.jar` library to classpath
+
+1. place library in path you want on agent machine.
+
+
+
 
