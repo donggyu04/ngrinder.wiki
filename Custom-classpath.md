@@ -17,7 +17,6 @@ let's see how to add `common-lang3-3-10.jar` library to classpath
 3. Result
 
    - Before setting
-
       - Not find library in test script.
 
       <img width="1000" src="assets/custom-classpath-3.png">
