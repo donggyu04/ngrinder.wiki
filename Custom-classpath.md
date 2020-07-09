@@ -12,6 +12,8 @@ let's see how to add `common-lang3-3-10.jar` library to classpath
 
    <img width="680" src="assets/custom-classpath-2.png">
 
+   - `agent.conf` file is located in your agent home path.
+
 
 
 
