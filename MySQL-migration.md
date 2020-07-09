@@ -1,5 +1,4 @@
 Since 3.5.0 we support MySQL for main database and fade out Cubrid. so, we provide migration script from Cubrid to MySQL.
-you can use by following steps.
 
 1. Download migration scripts from GitHub.
 
