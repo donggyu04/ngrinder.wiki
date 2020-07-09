@@ -5,6 +5,8 @@ until now, you must put them in `lib` folder that unzipped downloaded agent arch
 let's see how to add `common-lang3-3-10.jar` library to classpath
 
 1. place library in path you want on agent machine.
+   
+   <img width="486" src="assets/custom-classpath-1.png">
 
 
 
