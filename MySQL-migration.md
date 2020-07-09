@@ -1,4 +1,4 @@
-Since 3.5.0 we support MySQL for main database and fade out Cubrid. so, we provide migration script from Cubrid to MySQL.
+Since nGrinder 3.5.0 we support MySQL for main database and fade out Cubrid. so, we provide migration script from Cubrid to MySQL.
 
 1. Download migration scripts from GitHub.
 
