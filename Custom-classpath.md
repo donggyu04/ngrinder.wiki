@@ -14,7 +14,15 @@ let's see how to add `common-lang3-3-10.jar` library to classpath
 
    <img width="680" src="assets/custom-classpath-2.png">
 
-3. 
+3. Result
+
+   - Before settings
+
+      <img width="1000" src="assets/custom-classpath-3.png">
+
+   - After
+
+      <img width="1000" src="assets/custom-classpath-4.png">
 
 
 
