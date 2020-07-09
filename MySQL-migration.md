@@ -1,6 +1,13 @@
-Since 3.5.0, we support MySQL for main database and fade out Cubrid.  
-so, we provide cubrid to mysql migration script.
+Since 3.5.0 we support MySQL for main database and fade out Cubrid. so, we provide Cubrid to MySQL migration script.  
+you can use by following steps.
 
-you can find this 
+1. Download migration scripts from GitHub.
 
-![](assets/mysql-migration-1.png)
+<img width="437" src="assets/mysql-migration-1.png">
+
+2. Edit database configuration in `cubrid-to-mysql-migrator.js`.
+3. Run npm install for installation required modules.
+4. Run node --max-old-space-size=5120 cubrid-to-mysql-migrator.js.
+5. 
+
+<img width="437" src="assets/mysql-migration-2.png">
