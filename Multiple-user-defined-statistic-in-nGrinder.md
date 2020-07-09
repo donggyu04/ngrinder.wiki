@@ -10,6 +10,6 @@ you can see the chart for user defined statistics in the detailed report.
 
 2. 
 
-<img width="700" src="assets/multiple-user-defined-statistic-2.png">
+<img width="700" src="assets/multiple-user-defined-statistic-3.png">
 
 
