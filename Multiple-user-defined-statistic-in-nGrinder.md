@@ -2,3 +2,14 @@ Currently, we support [user defined statistic](https://github.com/naver/ngrinder
 since nGrinder 3.5.0 we provide multiple user defined statistic.
 
 
+you can see the chart for user defined statistics in the detailed report.
+
+1. Single test.
+
+<img width="1000" src="assets/multiple-user-defined-statistic-2.png">
+
+2. 
+
+<img width="1000" src="assets/multiple-user-defined-statistic-2.png">
+
+
