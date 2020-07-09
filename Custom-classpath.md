@@ -6,11 +6,11 @@ let's see how to add `common-lang3-3-10.jar` library to classpath
 
 1. place library in path you want on agent machine.
    
-   <img width="486" src="assets/custom-classpath-1.png">
+   <img width="485" src="assets/custom-classpath-1.png">
 
 2. Open `agent.conf` file and edit `agent.jvm.classpath` option.
 
-   <img width="486" src="assets/custom-classpath-2.png">
+   <img width="680" src="assets/custom-classpath-2.png">
 
 
 
