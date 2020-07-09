@@ -10,4 +10,4 @@ you can use by following steps.
 4. Run node --max-old-space-size=5120 cubrid-to-mysql-migrator.js.
 5. 
 
-<img width="437" src="assets/mysql-migration-2.png">
+<img width="561" src="assets/mysql-migration-2.png">
