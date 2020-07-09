@@ -6,7 +6,7 @@ you can use by following steps.
    <img width="437" src="assets/mysql-migration-1.png">
 
 2. Edit database configuration in `cubrid-to-mysql-migrator.js`.
-3. Run `npm install` for installation required modules.
+3. Run `npm install` to install the required modules.
 4. Run `node --max-old-space-size=5120 cubrid-to-mysql-migrator.js`.
    - You must create ngrinder database manually in your MySQL before running the script.
 5. After some time.
