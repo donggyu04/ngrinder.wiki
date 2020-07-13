@@ -1,29 +1,31 @@
-Some tests may need to large amounts of libraries. it leads to time consuming for preparing test.  
-If you want to avoid this, you can distribute libraries to agent machine manually before running the test.  
-until now, you must put them in `lib` folder that unzipped downloaded agent archive. it was a very limited option so we decided to provide a way to add classpath on worker process.
+Some tests need external libraries. As larger libraries that the test is importing, time for preparing the performance test goes longer.  
+To avoid longer preparation time, you can manually distribute libraries to agent machine and refer to it.  
+Until now, you must put them in the `lib` folder that unzipped downloaded agent archive. It was a very limited option. So, we decided to provide another way to add classpath on worker process.
 
-let's see how to add `common-lang3-3-10.jar` library to classpath
+Let's see how to add `common-lang3-3-10.jar` library to the classpath.
 
-1. place library in path you want on agent machine.
+1. Place library in any path you want on agent machine.
    
    <img width="485" src="assets/custom-classpath-1.png">
 
-2. Open `agent.conf` file and edit `agent.jvm.classpath` option.
-
-   - `agent.conf` file is located in your agent home path.
-   - Restart agent for take effect to option.
+2. Open `${NGRINDER_AGENT_HOME}/agent.conf` file and edit `agent.jvm.classpath` option.
 
    <img width="680" src="assets/custom-classpath-2.png">
 
-3. Result
+   ```
+   agent.jvm.classpath=${LIBRARY_PATH}
+   ```
+   Restart the agent for the option to take effect.
 
-   - Before setting.
+3. Refer to imported library.
 
-      - Not find library in test script.
+   - Before setting
 
       <img width="1000" src="assets/custom-classpath-3.png">
 
-   - After setting.
+      Cannot find the library in test script.
+
+   - After setting
 
       <img width="1000" src="assets/custom-classpath-4.png">
 
