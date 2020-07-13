@@ -33,5 +33,12 @@ you select `Add GitHub` then the file will be created automatically and a new wi
    - default value is project root.
    - script searching simply proceeds based on file extension .py, .groovy. therefore, all files that has extension will be searched.
      so i recommend to save ngrinder scripts in specific folder and specify that to script-root.
+
+#### 3. Validation
+We provide chec wether valid or i
+
+
+### 2. Run test with github storage
+
 ### 3. Script structure
 
