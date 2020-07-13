@@ -52,7 +52,7 @@ Let's run test with above settings.
 ##### 2. Run test
 
 <img width="250" src="assets/github-script-storage-5.png">
-<img width="650" src="assets/github-script-storage-6.png">
+<img width="750" src="assets/github-script-storage-6.png">
 
 ### 3. Script structure
 
