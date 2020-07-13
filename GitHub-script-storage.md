@@ -9,9 +9,11 @@ Currently, nGrinder is svn server itself to manage test scripts. but svn is too 
 If you want to use GitHub storage you must edit `.gitconfig.yml`.
 this file can be added at the script selection element.
 
-<img width="650" src="assets/github-script-storage-1.png">
+<img width="600" src="assets/github-script-storage-1.png">
 
-if you select `Add GitHub`, the file will be created automatically and a new window will be open for immediate modification.
+you select `Add GitHub` then the file will be created automatically and a new window will be open for immediate modification.
+
+<img width="800" src="assets/github-script-storage-2.png">
 
 ### 2. Run test with GitHub storage
 
