@@ -61,5 +61,5 @@ Let's run test with above settings.
       - I recommend that scripts be managed in a subfolder rather than project root.
    - Resources or libraries put in resources and lib folder of the same depth with test script.
 
-<img width="450" src="assets/github-script-storage-5.png">
+<img width="450" src="assets/github-script-storage-7.png">
 
