@@ -44,8 +44,8 @@ We support you to check if your settings are valid.
 Let's run test with above settings.
 
 ##### 1. Select github storage
-    - scripts are cached to minimize github API calls and will be loaded when you open the script selection.
-    - if you update github script before the cache expires, you must click the refresh script button.
+   - scripts are cached to minimize github API calls and will be loaded when you open the script selection.
+   - if you update github script before the cache expires, you must click the refresh script button.
 
 <img width="600" src="assets/github-script-storage-4.png">
 
@@ -61,5 +61,8 @@ Let's run test with above settings.
       - I recommend that scripts be managed in a subfolder rather than project root.
    - Resources or libraries put in resources and lib folder of the same depth with test script.
 
-<img width="450" src="assets/github-script-storage-7.png">
+<img width="350" src="assets/github-script-storage-7.png">
+
+2. Maven Groovy script
+   - 
 
