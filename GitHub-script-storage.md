@@ -47,7 +47,7 @@ Let's run test with above settings.
     - scripts are cached to minimize github API calls and will be loaded when you open the script selection.
     - if you update github script before the cache expires, you must click the refresh script button.
 
-<img width="650" src="assets/github-script-storage-4.png">
+<img width="600" src="assets/github-script-storage-4.png">
 
 ##### 2. Run test
 
