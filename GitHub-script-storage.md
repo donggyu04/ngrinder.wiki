@@ -35,8 +35,9 @@ you select `Add GitHub` then the file will be created automatically and a new wi
      so i recommend to save ngrinder scripts in specific folder and specify that to script-root.
 
 #### 3. Validation
-We provide chec wether valid or i
+We support you to check if your settings are valid.
 
+<img width="800" src="assets/github-script-storage-3.png">
 
 ### 2. Run test with github storage
 
