@@ -13,6 +13,6 @@ you can see the chart for user defined statistics in the detailed report.
 
 <img width="750" src="assets/multiple-user-defined-statistic-3.png">
 
-> Result ​​may differ depending on the expression and test settings. see [the grinder statistic document](http://grinder.sourceforge.net/g3/script-javadoc/net/grinder/script/Statistics.html) for more detail.
+> Result ​​may differ depending on the expression and test settings. See [the grinder statistic document](http://grinder.sourceforge.net/g3/script-javadoc/net/grinder/script/Statistics.html) for more detail.
 
 
