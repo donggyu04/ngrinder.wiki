@@ -39,4 +39,5 @@ Since nGrinder 3.5.0, we decided to fade out Cubrid. Now, nGrinder supports MySQ
    > Before running the script, you must create the `ngrinder` database manually in your MySQL database.
 
 5. Migration will be done in a few minutes.
+
    <img width="561" src="assets/mysql-migration-2.png">
