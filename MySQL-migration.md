@@ -36,7 +36,7 @@ Since nGrinder 3.5.0, we decided to fade out Cubrid. Now, nGrinder supports MySQ
     ```
     node --max-old-space-size=5120 cubrid-to-mysql-migrator.js
     ```
-   > Before running the script, you must create the `ngrinder` database manually in your MySQL database.
+   > Before running the script, you must create the database `ngrinder` manually in your MySQL database.
 
 5. Migration will be done in a few minutes.
 
