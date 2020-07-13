@@ -64,9 +64,9 @@ Let's run test with above settings.
 <img width="350" src="assets/github-script-storage-7.png">
 
 2. Maven Groovy script
-   - script folder structure has the form `src/main/java/{script}`, and the pom.xml file must exist at the same depth with `src` folder to be recognized as a maven groovy script.
-   - Put resources in `resources` folder of same depth with `java` folder.
-   - Maven groovy project doesn't have `lib` folder so, if you want to add some libraries for test you can write that in `pom.xml`.
+   - script folder structure has the form **src/main/java/{script}**, and the pom.xml file must exist at the same depth with **src** folder to be recognized as a maven groovy script.
+   - Put resources in **resources** folder of same depth with **java** folder.
+   - Maven groovy project doesn't have **lib** folder so, if you want to add some libraries for test you can write that in **pom.xml**.
    - If it doesn't fit the maven groovy project structure, it will be recognized as a normal script.
 
 <img width="350" src="assets/github-script-storage-7.png">
