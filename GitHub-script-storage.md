@@ -1,8 +1,8 @@
-# OverView
+# 1. OverView
 
 Currently, nGrinder is svn server itself to manage test scripts. but svn is too old and make strong reliance with nGrinder. so, we added github as another script storage.
 
-# Usage
+# 2. Usage
 
 ### 1. `.gitconfig.yml`
 
