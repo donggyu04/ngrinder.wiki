@@ -15,16 +15,16 @@ you select `Add GitHub` then the file will be created automatically and a new wi
 
 <img width="800" src="assets/github-script-storage-2.png">
 
-#### 1. Required settings
-        - name:
-        - owner: 
-        - repo:
-        - access-token: 
+##### 1. Required settings
+       - name:
+       - owner: 
+       - repo:
+       - access-token: 
 
-#### 2. Optional settings
-        - branch:
-        - base-url:
-        - script-root:
+##### 2. Optional settings
+       - branch:
+       - base-url:
+       - script-root:
 
 ### 2. Run test with GitHub storage
 
