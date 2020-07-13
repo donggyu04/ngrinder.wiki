@@ -23,11 +23,15 @@ you select `Add GitHub` then the file will be created automatically and a new wi
 - access-token: github personal access token.
 
 ##### 2. Optional settings
-- branch:
-- base-url:
-- script-root:
-
-### 2. Run test with github storage
-
+- branch: base branch for searching test scripts.
+   - default value is repository default branch.
+- base-url: API base URL of github server to access.
+   - default value is `https://api.github.com`
+   - If you using your own github server, you can change API base URl by this.
+   - default value of this setting can be changed by the system configuration of nGrinder.
+- script-root: settings root path for searching test scripts.
+   - default value is project root.
+   - script searching simply proceeds based on file extension .py, .groovy. therefore, all files that has extension will be searched.
+     so i recommend to save ngrinder scripts in specific folder and specify that to script-root.
 ### 3. Script structure
 
