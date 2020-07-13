@@ -4,7 +4,7 @@ Currently, nGrinder is svn server itself to manage test scripts. but svn is too 
 
 # 2. Usage
 
-### 1. `.gitconfig.yml`
+## 1. `.gitconfig.yml`
 
 If you want to use github storage you must edit `.gitconfig.yml`.
 this file can be added at the script selection element.
