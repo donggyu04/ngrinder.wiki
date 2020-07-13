@@ -69,5 +69,5 @@ Let's run test with above settings.
    - Maven groovy project doesn't have **lib** folder so, if you want to add some libraries for test you can write that in **pom.xml**.
    - If it doesn't fit the maven groovy project structure, it will be recognized as a normal script.
 
-<img width="350" src="assets/github-script-storage-8.png">
+<img width="650" src="assets/github-script-storage-8.png">
 
