@@ -59,10 +59,11 @@ Let's run test with above settings.
 1. Normal script(Jython, Groovy)
    - Script can be located anywhere in the repository.
       - I recommend that scripts be managed in a subfolder rather than project root.
-   - Resources or libraries put in resources and lib folder of the same depth with test script.
+   - Resources or libraries put in `resources` and `lib` folder of the same depth with test script.
 
 <img width="350" src="assets/github-script-storage-7.png">
 
 2. Maven Groovy script
    - 
+   - Put resources in `resources` folder of same depth with `java` folder.
 
