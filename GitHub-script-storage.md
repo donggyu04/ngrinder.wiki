@@ -17,7 +17,7 @@ you select `Add GitHub` then the file will be created automatically and a new wi
 
 ##### 1. Required settings
 - name: name of the repository to be displayed in the script selection element.
-   - you can add multiple GitHub repository settings. Therefore, it must a unique value.
+   - you can add multiple GitHub repository settings. therefore, it must have a unique value.
 - owner: 
 - repo:
 - access-token: 
