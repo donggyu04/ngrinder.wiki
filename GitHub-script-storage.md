@@ -54,5 +54,12 @@ Let's run test with above settings.
 <img width="300" src="assets/github-script-storage-5.png">
 <img width="800" src="assets/github-script-storage-6.png">
 
-## 3. Script structure
+### 3. Script structure
+
+1. Normal script(Jython, Groovy)
+   - Script can be located anywhere in the repository.
+      - I recommend that scripts be managed in a subfolder rather than project root.
+   - Resources or libraries put in resources and lib folder of the same depth with test script.
+
+<img width="450" src="assets/github-script-storage-5.png">
 
