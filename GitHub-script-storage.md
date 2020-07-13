@@ -4,7 +4,7 @@ Currently, nGrinder is svn server itself to manage test scripts. but svn is too 
 
 # 2. Usage
 
-## 1. `.gitconfig.yml`
+### 1. `.gitconfig.yml`
 
 If you want to use github storage you must edit `.gitconfig.yml`.
 this file can be added at the script selection element.
@@ -34,7 +34,7 @@ you select `Add GitHub` then the file will be created automatically and a new wi
    - script searching simply proceeds based on file extension .py, .groovy. therefore, all files that has extension will be searched.
      so i recommend to save ngrinder scripts in specific folder and specify that to script-root.
 
-#### 3. Validation
+##### 3. Validation
 We support you to check if your settings are valid.
 
 <img width="800" src="assets/github-script-storage-3.png">
@@ -43,13 +43,13 @@ We support you to check if your settings are valid.
 
 Let's run test with above settings.
 
-#### 1. Select github storage
+### 1. Select github storage
     - scripts are cached to minimize github API calls and will be loaded when you open the script selection.
     - if you update github script before the cache expires, you must click the refresh script button.
 
 <img width="800" src="assets/github-script-storage-4.png">
 
-#### 2. Run test
+### 2. Run test
 
 <img width="300" src="assets/github-script-storage-5.png">
 <img width="800" src="assets/github-script-storage-6.png">
