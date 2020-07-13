@@ -41,5 +41,18 @@ We support you to check if your settings are valid.
 
 ### 2. Run test with github storage
 
+Let's run test with above settings.
+
+#### 1. Select github storage
+    - scripts are cached to minimize github API calls and will be loaded when you open the script selection.
+    - if you update github script before the cache expires, you must click the refresh script button.
+
+<img width="800" src="assets/github-script-storage-4.png">
+
+#### 2. Run test
+
+<img width="300" src="assets/github-script-storage-5.png">
+<img width="800" src="assets/github-script-storage-6.png">
+
 ### 3. Script structure
 
