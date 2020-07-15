@@ -1,5 +1,3 @@
-# Server Mode Agent
-
 This chapter describes about the nGrinder server mode agent.
 
 Legacy nGrinder agents must be accessible to nGrinder controller via TCP. Therefore, it was difficult to set up a private agents to connect to the controller behind a firewall.
