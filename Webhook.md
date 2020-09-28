@@ -12,10 +12,10 @@ Let's go to see how to use the nGrinder webhook.
 
 | name |  description |
 | --- | --- |
-| **Payload URL** | 웹훅 이 트리거 될 때 호출되는 URL 입니다. 모든 요청은 POST 방식으로 요청됩니다 |
-| **Content Type** | 웹훅 요청의 컨텐트 타입입니다. application/json, application/x-www-form-urlencoded 형식이 지원됩니다  |
-| **Start** | 체크 시 테스트 시작 시점에 웹훅이 트리거 됩니다 |
-| **Finish** | 체크 시 테스트 종료 시점에 웹훅이 트리거 됩니다  |
+| **Payload URL** | The URL called when the webhook is triggered. All requests are requested by POST method |
+| **Content Type** | Content type of webhook request, `application/json` and `application/x-www-form-urlencoded` are supported |
+| **Start** | Check if webhook is triggered at the start time of the test |
+| **Finish** | Check if webhook is triggered at the finish time of the test |
 | **Active** | 웹훅 활성화를 선택합니다  |
 
 <img src="https://user-images.githubusercontent.com/14273601/94458265-ae1f5580-01f0-11eb-9c90-a3dd9c1c943d.png" width="500" height="400" />
