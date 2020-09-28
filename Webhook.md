@@ -5,7 +5,7 @@ Let's go to see how to use the nGrinder webhook.
 
 1. Go to the `webhook settings` menu
 
-<img src="https://user-images.githubusercontent.com/14273601/94457997-4e28af00-01f0-11eb-8cb9-409fe5ee598f.png" width="185" height="380" />
+<img src="https://user-images.githubusercontent.com/14273601/94457997-4e28af00-01f0-11eb-8cb9-409fe5ee598f.png" width="185" height="385" />
 
 
 2. Enter the settings below
@@ -14,9 +14,9 @@ Let's go to see how to use the nGrinder webhook.
 | --- | --- |
 | **Payload URL** | The URL called when the webhook is triggered. All requests are requested by POST method |
 | **Content Type** | Content type of webhook request, `application/json` and `application/x-www-form-urlencoded` are supported |
-| **Start** | Decide if webhook is triggered at the start of the test. |
-| **Finish** | Decide if webhook is triggered at the finish of the test. |
-| **Active** | Decide if webhook is enabled or not |
+| **Start** | Determine if webhook is triggered at the start of the test. |
+| **Finish** | Determine if webhook is triggered at the finish of the test. |
+| **Active** | Determine if webhook is enabled or not |
 
 <img src="https://user-images.githubusercontent.com/14273601/94458265-ae1f5580-01f0-11eb-9c90-a3dd9c1c943d.png" width="500" height="400" />
 
