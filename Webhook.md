@@ -66,4 +66,4 @@ Let's go to see how to use the nGrinder webhook.
 
 # 3. Check the result
 
-<img src="https://user-images.githubusercontent.com/14273601/94451481-6b0db400-01e9-11eb-9428-720d188848b3.png" width="730" height="580" />
+<img src="https://user-images.githubusercontent.com/14273601/94462466-8501c380-01f6-11eb-8f77-db054bb78e61.png" width="715" height="540" />
