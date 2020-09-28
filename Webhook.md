@@ -10,7 +10,7 @@ Let's go to see how to use the nGrinder webhook.
 
 2. Enter the settings below
 
-| name |  description |
+| Name |  Description |
 | --- | --- |
 | **Payload URL** | The URL called when the webhook is triggered. All requests are requested by POST method |
 | **Content Type** | Content type of webhook request, `application/json` and `application/x-www-form-urlencoded` are supported |
@@ -31,33 +31,35 @@ Let's go to see how to use the nGrinder webhook.
 #### 1. START 
 
 
-| 필드 | 타입  | 설명 |
+| Filed | Type  | Description |
 | --- | --- | --- |
-| createdUserId  | String | User's id who run the test |
+| createdUserId  | String | User's ID who run the test |
 | testName  | String |  Test name  |
-|  scriptName | String | script name |
-|  startTime | String | Test start time |
-|  testId | long | Test identifer number |
-|  vuser | int | vuer count of test |
+|  scriptName | String | Script name |
+|  startTime | String | Start time |
+|  eventType | String | Type of the event that triggered webhook |
+|  tags | String | Tag names |
+|  testId | long | Identification number |
+|  vuser | int | virtual users count |
 
 #### 2. FINISH
 
-| 필드 | 타입  | 설명 |
+| Field | Type | Description |
 | --- | --- | --- |
-| createdUserId  | String |   실행 유저 아이디 |
-| testName  | String |  테스트 제목  |
-|  scriptName | String | 스크립트 이름 |
-|  finishTime | String | 종료 시간 |
-|  runTime | String | 수행 시간 |
-|  status | String | 종료 상태 |
-|  testId | long | 테스트 번호 |
-|  errors | long | 에러 수 |
-|  executedTests | long | 실행 된 테스트 수 |
-|  successfulTests | long | 성공 수 |
-|  peakTPS | double | 최고 TPS |
-|  TPS | double | 평균 TPS |
-|  meanTestTime | double | 평균 테스트 수행 시간 |
-|  vuser | int | 가상 유저 수 |
+| createdUserId  | String | User's ID who run the test |
+| testName  | String |  Test name  |
+|  scriptName | String | Script name |
+|  finishTime | String | Finish time |
+|  runTime | String | Total running time |
+|  status | String | Finish status |
+|  testId | long | Identification number |
+|  errors | long | Errors count |
+|  executedTests | long | Total executed test |
+|  successfulTests | long | Success test |
+|  peakTPS | double | Top(Peak) TPS |
+|  TPS | double | Average TPS |
+|  meanTestTime | double | Mean test time |
+|  vuser | int | virtual users count |
 
 
 # 3. Check the result
