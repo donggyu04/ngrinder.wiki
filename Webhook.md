@@ -21,7 +21,7 @@ Let's go to see how to use the nGrinder webhook.
 <img src="https://user-images.githubusercontent.com/14273601/94458265-ae1f5580-01f0-11eb-9c90-a3dd9c1c943d.png" width="500" height="400" />
 
 
-3. check validation
+3. Check your URL is valid.
 
 <img src="https://user-images.githubusercontent.com/14273601/94451326-34d03480-01e9-11eb-84ea-9f86a554a5fe.png" width="830" height="220" />
 
