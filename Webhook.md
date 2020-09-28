@@ -23,7 +23,7 @@ Let's go to see how to use the nGrinder webhook.
 
 3. Check your URL is valid, the validation result will be added to recent activation automatically
 
-<img src="https://user-images.githubusercontent.com/14273601/94451326-34d03480-01e9-11eb-84ea-9f86a554a5fe.png" width="830" height="220" />
+<img src="https://user-images.githubusercontent.com/14273601/94460569-e07e8200-01f3-11eb-9e86-2e2703bcb106.png" width="850" height="175" />
 
 
 # 2. Payload
