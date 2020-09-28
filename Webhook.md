@@ -37,7 +37,7 @@ Let's go to see how to use the nGrinder webhook.
 | testName  | String |  Test name  |
 |  scriptName | String | Script name |
 |  startTime | String | Start time |
-|  eventType | String | Type of the event that triggered webhook |
+|  eventType | String | Type of the event that triggered the webhook |
 |  tags | String | Tag names |
 |  testId | long | Identification number |
 |  vuser | int | virtual users count |
@@ -52,6 +52,8 @@ Let's go to see how to use the nGrinder webhook.
 |  finishTime | String | Finish time |
 |  runTime | String | Total running time |
 |  status | String | Finish status |
+|  eventType | String | Type of the event that triggered the webhook |
+|  tags | String | Tag names |
 |  testId | long | Identification number |
 |  errors | long | Errors count |
 |  executedTests | long | Total executed test |
