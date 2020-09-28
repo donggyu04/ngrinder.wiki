@@ -21,7 +21,7 @@ Let's go to see how to use the nGrinder webhook.
 <img src="https://user-images.githubusercontent.com/14273601/94458265-ae1f5580-01f0-11eb-9c90-a3dd9c1c943d.png" width="500" height="400" />
 
 
-3. Check your URL is valid, validation result will be added to recent activation automatically
+3. Check your URL is valid, the validation result will be added to recent activation automatically
 
 <img src="https://user-images.githubusercontent.com/14273601/94451326-34d03480-01e9-11eb-84ea-9f86a554a5fe.png" width="830" height="220" />
 
@@ -33,12 +33,12 @@ Let's go to see how to use the nGrinder webhook.
 
 | 필드 | 타입  | 설명 |
 | --- | --- | --- |
-| createdUserId  | String |   실행 유저 아이디 |
-| testName  | String |  테스트 제목  |
-|  scriptName | String | 스크립트 이름 |
-|  startTime | String | 시작 시간 |
-|  testId | long | 테스트 번호 |
-|  vuser | int | 가상 유저 수 |
+| createdUserId  | String | User's id who run the test |
+| testName  | String |  Test name  |
+|  scriptName | String | script name |
+|  startTime | String | Test start time |
+|  testId | long | Test identifer number |
+|  vuser | int | vuer count of test |
 
 #### 2. FINISH
 
