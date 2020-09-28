@@ -5,7 +5,7 @@ Let's go to see how to use the nGrinder webhook.
 
 1. Go to `webhook settings` menu
 
-<img src="https://user-images.githubusercontent.com/14273601/94457997-4e28af00-01f0-11eb-8cb9-409fe5ee598f.png" width="170" height="380" />
+<img src="https://user-images.githubusercontent.com/14273601/94457997-4e28af00-01f0-11eb-8cb9-409fe5ee598f.png" width="180" height="380" />
 
 
 2. input your settings
