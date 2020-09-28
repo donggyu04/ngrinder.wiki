@@ -8,7 +8,7 @@ Let's go to see how to use the nGrinder webhook.
 <img src="https://user-images.githubusercontent.com/14273601/94449150-bd010a80-01e6-11eb-83c9-7cf46a0f25c5.png" width="181" height="380" />
 
 
-
+#### 3. input your settings
 
 <img src="https://user-images.githubusercontent.com/14273601/94451133-02bed280-01e9-11eb-98ce-99c4ae427f18.png" width="530" height="440" />
 
@@ -19,6 +19,8 @@ Let's go to see how to use the nGrinder webhook.
 | **Start** | 체크 시 테스트 시작 시점에 웹훅이 트리거 됩니다 |
 | **Finish** | 체크 시 테스트 종료 시점에 웹훅이 트리거 됩니다  |
 | **Active** | 웹훅 활성화를 선택합니다  |
+
+#### 3. check validation
 
 <img src="https://user-images.githubusercontent.com/14273601/94451326-34d03480-01e9-11eb-84ea-9f86a554a5fe.png" width="830" height="220" />
 
