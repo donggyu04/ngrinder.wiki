@@ -40,7 +40,7 @@ Let's go to see how to use the nGrinder webhook.
 |  eventType | String | Type of the event that triggered the webhook |
 |  tags | String | Tag names |
 |  testId | long | Identification number |
-|  vuser | int | virtual users count |
+|  vuser | int | Virtual users count |
 
 #### 2. FINISH
 
@@ -59,9 +59,9 @@ Let's go to see how to use the nGrinder webhook.
 |  executedTests | long | Total executed test |
 |  successfulTests | long | Success test |
 |  peakTPS | double | Top(Peak) TPS |
-|  TPS | double | Average TPS |
+|  TPS | double | Average of TPS |
 |  meanTestTime | double | Mean test time |
-|  vuser | int | virtual users count |
+|  vuser | int | Virtual users count |
 
 
 # 3. Check the result
