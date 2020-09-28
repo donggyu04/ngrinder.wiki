@@ -3,11 +3,16 @@ Let's go to see how to use the nGrinder webhook.
 
 # 1. Webhook settings
 
+#### 1. Go to `webhook settings` menu
+
 <img src="https://user-images.githubusercontent.com/14273601/94449150-bd010a80-01e6-11eb-83c9-7cf46a0f25c5.png" width="181" height="380" />
+
+
+
 
 <img src="https://user-images.githubusercontent.com/14273601/94451133-02bed280-01e9-11eb-98ce-99c4ae427f18.png" width="530" height="440" />
 
-| 설정 |  설명 |
+| name |  description |
 | --- | --- |
 | **Payload URL** | 웹훅 이 트리거 될 때 호출되는 URL 입니다. 모든 요청은 POST 방식으로 요청됩니다 |
 | **Content Type** | 웹훅 요청의 컨텐트 타입입니다. application/json, application/x-www-form-urlencoded 형식이 지원됩니다  |
