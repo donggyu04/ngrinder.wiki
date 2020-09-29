@@ -57,7 +57,7 @@ Let's go to see how to use the nGrinder webhook.
 |  testId | long | Identification number |
 |  errors | long | Errors count |
 |  executedTests | long | Total executed test |
-|  successfulTests | long | Success test |
+|  successfulTests | long | Successful test |
 |  peakTPS | double | Top(Peak) TPS |
 |  TPS | double | Average of TPS |
 |  meanTestTime | double | Mean test time |
