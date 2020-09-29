@@ -1,5 +1,5 @@
-nGrinder 3.5.2 supports Webhook for specific events. A very simple configuration allows you to use it.
-Let's go to see how to use the nGrinder webhook.
+nGrinder 3.5.2 supports Webhook for specific events. A very simple configuration allows you to use it.  
+Let's see how to use the nGrinder webhook.
 
 # 1. Webhook settings
 
